@@ -1,3 +1,9 @@
+## [7.0.17](https://github.com/rvagg/ghauth/compare/v7.0.16...v7.0.17) (2026-12-01)
+
+### Trivial Changes
+
+* **deps-dev:** bump semantic-release from 25.0.9 to 26.0.1 ([#95](https://github.com/rvagg/ghauth/issues/95)) ([ae2bebe](https://github.com/rvagg/ghauth/commit/ae2bebe597c508c14f19cf878a2cbdd70d467afe))
+
 ## [7.0.16](https://github.com/rvagg/ghauth/compare/v7.0.15...v7.0.16) (2026-11-02)
 
 ### Trivial Changes
