@@ -1,3 +1,9 @@
+## [7.0.18](https://github.com/rvagg/ghauth/compare/v7.0.17...v7.0.18) (2026-12-01)
+
+### Trivial Changes
+
+* **deps:** bump ora from 9.4.1 to 10.0.0 ([#94](https://github.com/rvagg/ghauth/issues/94)) ([c3bd79d](https://github.com/rvagg/ghauth/commit/c3bd79dff01589016c1882282e82cea118b8b341))
+
 ## [7.0.17](https://github.com/rvagg/ghauth/compare/v7.0.16...v7.0.17) (2026-12-01)
 
 ### Trivial Changes
