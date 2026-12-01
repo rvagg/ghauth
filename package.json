@@ -4,9 +4,6 @@
   "description": "Create and load persistent GitHub authentication tokens for command-line apps",
   "type": "module",
   "exports": "./ghauth.js",
-  "engines": {
-    "node": ">=20"
-  },
   "scripts": {
     "lint": "standard",
     "test:unit": "node --test test/*.test.js",
@@ -31,7 +28,7 @@
   ],
   "license": "MIT",
   "dependencies": {
-    "ora": "^9.1.0",
+    "ora": "^10.0.0",
     "read": "^6.0.0"
   },
   "devDependencies": {
